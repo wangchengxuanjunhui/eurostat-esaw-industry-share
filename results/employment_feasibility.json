@@ -1,0 +1,291 @@
+{
+ "dataset": "lfsa_egan2",
+ "label": "Employed persons by economic activity (NACE Rev. 2) (2008-2026)",
+ "updated": "2026-12-10T23:00:00+0100",
+ "sec21_over_total_2024": {
+  "D_GE4": {
+   "n": 30,
+   "median": 0.998,
+   "min": 0.9486,
+   "max": 1.0
+  },
+  "FAT": {
+   "n": 23,
+   "median": 0.9988,
+   "min": 0.9486,
+   "max": 1.0
+  }
+ },
+ "query": {
+  "unit": "THS_PER",
+  "sex": "T",
+  "age": "Y20-64",
+  "geos": 31,
+  "years": [
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ]
+ },
+ "dimension_sizes": {
+  "freq": 1,
+  "unit": 1,
+  "sex": 1,
+  "age": 1,
+  "nace_r2": 23,
+  "geo": 31,
+  "time": 10
+ },
+ "geo_available_in_response": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EL",
+  "ES",
+  "FI",
+  "FR",
+  "HR",
+  "HU",
+  "IE",
+  "IS",
+  "IT",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK",
+  "UK"
+ ],
+ "n_values": 6529,
+ "main_ge4_2024": {
+  "n": 30,
+  "countries": [
+   "AT",
+   "BE",
+   "BG",
+   "CH",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "EL",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
+  "coverage": {
+   "2024": {
+    "n_countries": 30,
+    "with_TOTAL": 30,
+    "with_TOTAL_and_ge15_sections": 30,
+    "sections_nonzero": {
+     "A": 30,
+     "B": 27,
+     "C": 30,
+     "D": 29,
+     "E": 29,
+     "F": 30,
+     "G": 30,
+     "H": 30,
+     "I": 30,
+     "J": 30,
+     "K": 30,
+     "L": 30,
+     "M": 30,
+     "N": 30,
+     "O": 30,
+     "P": 30,
+     "Q": 30,
+     "R": 30,
+     "S": 30,
+     "T": 18,
+     "U": 9
+    }
+   }
+  }
+ },
+ "main_fat_2024": {
+  "n": 23,
+  "countries": [
+   "AT",
+   "BE",
+   "BG",
+   "CH",
+   "CZ",
+   "DE",
+   "EL",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IT",
+   "LT",
+   "LV",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
+  "coverage": {
+   "2024": {
+    "n_countries": 23,
+    "with_TOTAL": 23,
+    "with_TOTAL_and_ge15_sections": 23,
+    "sections_nonzero": {
+     "A": 23,
+     "B": 23,
+     "C": 23,
+     "D": 23,
+     "E": 23,
+     "F": 23,
+     "G": 23,
+     "H": 23,
+     "I": 23,
+     "J": 23,
+     "K": 23,
+     "L": 23,
+     "M": 23,
+     "N": 23,
+     "O": 23,
+     "P": 23,
+     "Q": 23,
+     "R": 23,
+     "S": 23,
+     "T": 15,
+     "U": 6
+    }
+   }
+  }
+ },
+ "main_ge4_2015": {
+  "coverage": {
+   "2015": {
+    "n_countries": 31,
+    "with_TOTAL": 31,
+    "with_TOTAL_and_ge15_sections": 31,
+    "sections_nonzero": {
+     "A": 31,
+     "B": 28,
+     "C": 31,
+     "D": 30,
+     "E": 31,
+     "F": 31,
+     "G": 31,
+     "H": 31,
+     "I": 31,
+     "J": 31,
+     "K": 31,
+     "L": 31,
+     "M": 31,
+     "N": 31,
+     "O": 31,
+     "P": 31,
+     "Q": 31,
+     "R": 31,
+     "S": 31,
+     "T": 23,
+     "U": 16
+    }
+   }
+  }
+ },
+ "main_fat_2015": {
+  "coverage": {
+   "2015": {
+    "n_countries": 26,
+    "with_TOTAL": 26,
+    "with_TOTAL_and_ge15_sections": 26,
+    "sections_nonzero": {
+     "A": 26,
+     "B": 26,
+     "C": 26,
+     "D": 26,
+     "E": 26,
+     "F": 26,
+     "G": 26,
+     "H": 26,
+     "I": 26,
+     "J": 26,
+     "K": 26,
+     "L": 26,
+     "M": 26,
+     "N": 26,
+     "O": 26,
+     "P": 26,
+     "Q": 26,
+     "R": 26,
+     "S": 26,
+     "T": 20,
+     "U": 13
+    }
+   }
+  }
+ },
+ "all_years_main_ge4_TOTAL": {
+  "2015": 31,
+  "2016": 31,
+  "2017": 29,
+  "2018": 31,
+  "2019": 29,
+  "2020": 0,
+  "2021": 30,
+  "2022": 29,
+  "2023": 28,
+  "2024": 30
+ },
+ "all_years_main_fat_TOTAL": {
+  "2015": 26,
+  "2016": 27,
+  "2017": 23,
+  "2018": 24,
+  "2019": 23,
+  "2020": 0,
+  "2021": 23,
+  "2022": 22,
+  "2023": 23,
+  "2024": 23
+ }
+}
